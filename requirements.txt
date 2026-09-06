@@ -1,0 +1,9 @@
+numpy
+pandas
+wordcloud
+matplotlib
+scikit-learn
+imbalanced-learn
+seaborn
+nltk
+Sastrawi
