@@ -1,0 +1,29 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Credentials and environment
+.env
+.env.*
+*token*
+*.key
+
+# Local / generated datasets
+data/
+tweets-data/
+*.csv
+
+# Cached models
+.cache/
+huggingface/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
