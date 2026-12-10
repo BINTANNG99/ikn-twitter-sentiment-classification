@@ -380,3 +380,9 @@ through Hugging Face Transformers.
 
 7. XGBoost. Python API Reference.  
    https://xgboost.readthedocs.io/en/stable/python/python_api.html
+
+## Merged experiments
+
+Related experiments from earlier repositories were consolidated here. Each is preserved with its full commit history on its own branch:
+
+- [`merged/IKN-Sentiment-Analysis`](https://github.com/BINTANNG99/ikn-twitter-sentiment-classification/tree/merged/IKN-Sentiment-Analysis), formerly `BINTANNG99/IKN-Sentiment-Analysis`
